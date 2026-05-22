@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Мои финансы</title>
+  <title>Privacy Policy — My Finances</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -17,127 +17,56 @@
     h2 { font-size: 18px; margin-top: 32px; margin-bottom: 8px; color: #1c4533; }
     p, li { font-size: 15px; color: #333; }
     .updated { color: #888; font-size: 13px; margin-bottom: 32px; }
-    .lang { display: inline-block; padding: 6px 14px; border: 1px solid #ccc;
-            border-radius: 20px; cursor: pointer; font-size: 13px; margin-right: 8px;
-            margin-bottom: 24px; text-decoration: none; color: #333; }
-    .lang.active { background: #1c4533; color: #fff; border-color: #1c4533; }
-    #en { display: none; }
   </style>
 </head>
 <body>
 
-<a href="#" class="lang active" onclick="show('ru')">Русский</a>
-<a href="#" class="lang" onclick="show('en')">English</a>
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: May 22, 2026</p>
 
-<!-- RUSSIAN -->
-<div id="ru">
-  <h1>Политика конфиденциальности</h1>
-  <p class="updated">Последнее обновление: 22 мая 2026 г.</p>
+<p><strong>My Finances</strong> ("App") is a personal income and expense tracking tool. This Privacy Policy explains what data is collected, how it is used, and how it is protected.</p>
 
-  <p>Приложение <strong>Мои финансы</strong> (далее — «Приложение») разработано Адилем Капановым и предназначено для личного учёта доходов и расходов. Настоящая Политика конфиденциальности описывает, какие данные собираются, как они используются и как защищаются.</p>
+<h2>1. Data the App Collects</h2>
+<p><strong>Data stored only on your device:</strong></p>
+<ul>
+  <li>Financial transactions: amounts, categories, dates, notes, tags</li>
+  <li>Accounts and currencies</li>
+  <li>Budgets and savings goals</li>
+  <li>App settings</li>
+</ul>
+<p>All of the above is stored exclusively on your device in a local SQLite database and system preferences. We have no access to this data and do not share it with any third parties.</p>
 
-  <h2>1. Какие данные собирает Приложение</h2>
-  <p><strong>Данные, хранящиеся только на вашем устройстве:</strong></p>
-  <ul>
-    <li>Финансовые операции: суммы, категории, даты, заметки, теги</li>
-    <li>Счета и валюты</li>
-    <li>Бюджеты и цели накоплений</li>
-    <li>Настройки приложения</li>
-  </ul>
-  <p>Все перечисленные данные хранятся исключительно на вашем устройстве в локальной базе данных (SQLite) и в системном хранилище настроек. Мы не имеем к ним доступа и не передаём их третьим лицам.</p>
+<h2>2. Google Drive Backup</h2>
+<p>The App offers an optional Google Drive backup feature. If you enable it:</p>
+<ul>
+  <li>You sign in via Google Sign-In. The App only accesses a private <em>App Data</em> folder in your Google Drive — invisible to other apps and users.</li>
+  <li>The App does not read, modify, or delete any other files in your Google Drive.</li>
+  <li>Backup files contain the same local data (transactions, accounts, settings) in JSON format.</li>
+  <li>You can disable backups and delete backup files at any time from the settings.</li>
+</ul>
 
-  <h2>2. Google Drive — резервное копирование</h2>
-  <p>Приложение предлагает необязательную функцию резервного копирования через Google Drive. Если вы включаете её:</p>
-  <ul>
-    <li>Вы входите в систему через Google Sign-In — при этом Приложение получает доступ только к специальной скрытой папке <em>App Data</em> в вашем Google Drive. Файлы резервных копий невидимы другим приложениям и пользователям.</li>
-    <li>Приложение не читает, не изменяет и не удаляет другие файлы вашего Google Drive.</li>
-    <li>Резервные копии содержат те же локальные данные (транзакции, счета, настройки), зашифрованные в формате JSON.</li>
-    <li>Вы можете в любой момент отключить резервное копирование и удалить файлы резервных копий из раздела настроек.</li>
-  </ul>
+<h2>3. Support &amp; Feedback</h2>
+<p>When you send a message via the in-app feedback form, your name, email address, and message are sent via <a href="https://www.emailjs.com" target="_blank">EmailJS</a> directly to the developer's inbox. This data is used solely to respond to your request and is not stored on third-party servers.</p>
 
-  <h2>3. Обратная связь и поддержка</h2>
-  <p>При отправке сообщения через форму обратной связи («Написать разработчику») ваше имя, адрес электронной почты и текст сообщения отправляются через сервис <a href="https://www.emailjs.com" target="_blank">EmailJS</a> непосредственно на почту разработчика. Эти данные используются только для ответа на ваш запрос и не хранятся на сторонних серверах.</p>
+<h2>4. Data the App Does NOT Collect</h2>
+<ul>
+  <li>Usage analytics or telemetry</li>
+  <li>Location data</li>
+  <li>Contacts or other personal device data</li>
+  <li>Advertising identifiers</li>
+</ul>
 
-  <h2>4. Данные, которые Приложение НЕ собирает</h2>
-  <ul>
-    <li>Аналитика и телеметрия использования</li>
-    <li>Геолокация</li>
-    <li>Контакты или другие личные данные устройства</li>
-    <li>Рекламные идентификаторы</li>
-  </ul>
+<h2>5. Security</h2>
+<p>All financial data is stored locally on your device. The App supports PIN code and biometric authentication. We recommend enabling these features for additional protection.</p>
 
-  <h2>5. Безопасность</h2>
-  <p>Все финансовые данные хранятся локально на вашем устройстве. Приложение поддерживает защиту PIN-кодом и биометрическую аутентификацию. Мы рекомендуем использовать эти функции для дополнительной защиты ваших данных.</p>
+<h2>6. Children</h2>
+<p>The App is not directed to children under 13 and does not knowingly collect data from children.</p>
 
-  <h2>6. Дети</h2>
-  <p>Приложение не предназначено для лиц младше 13 лет и не собирает данные о детях.</p>
+<h2>7. Changes to This Policy</h2>
+<p>If changes are made, the "Last updated" date at the top of this document will be revised. Continued use of the App constitutes acceptance of the updated Policy.</p>
 
-  <h2>7. Изменения в Политике конфиденциальности</h2>
-  <p>В случае внесения изменений дата «Последнее обновление» в начале этого документа будет обновлена. Продолжение использования Приложения означает согласие с обновлённой Политикой.</p>
+<h2>8. Contact</h2>
+<p>For privacy-related questions, please contact the developer: <a href="mailto:today1nomad@gmail.com">today1nomad@gmail.com</a></p>
 
-  <h2>8. Контакты</h2>
-  <p>По вопросам, связанным с конфиденциальностью данных, вы можете связаться с разработчиком: <a href="mailto:today1nomad@gmail.com">today1nomad@gmail.com</a></p>
-</div>
-
-<!-- ENGLISH -->
-<div id="en">
-  <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: May 22, 2026</p>
-
-  <p><strong>My Finances</strong> ("App") is developed by Adil Kapanov as a personal income and expense tracking tool. This Privacy Policy explains what data is collected, how it is used, and how it is protected.</p>
-
-  <h2>1. Data the App Collects</h2>
-  <p><strong>Data stored only on your device:</strong></p>
-  <ul>
-    <li>Financial transactions: amounts, categories, dates, notes, tags</li>
-    <li>Accounts and currencies</li>
-    <li>Budgets and savings goals</li>
-    <li>App settings</li>
-  </ul>
-  <p>All of the above is stored exclusively on your device in a local SQLite database and system preferences. We have no access to this data and do not share it with any third parties.</p>
-
-  <h2>2. Google Drive Backup</h2>
-  <p>The App offers an optional Google Drive backup feature. If you enable it:</p>
-  <ul>
-    <li>You sign in via Google Sign-In. The App only accesses a private <em>App Data</em> folder in your Google Drive — invisible to other apps and users.</li>
-    <li>The App does not read, modify, or delete any other files in your Google Drive.</li>
-    <li>Backup files contain the same local data (transactions, accounts, settings) in JSON format.</li>
-    <li>You can disable backups and delete backup files at any time from the settings.</li>
-  </ul>
-
-  <h2>3. Support & Feedback</h2>
-  <p>When you send a message via the in-app feedback form, your name, email address, and message are sent via <a href="https://www.emailjs.com" target="_blank">EmailJS</a> directly to the developer's inbox. This data is used solely to respond to your request and is not stored on third-party servers.</p>
-
-  <h2>4. Data the App Does NOT Collect</h2>
-  <ul>
-    <li>Usage analytics or telemetry</li>
-    <li>Location data</li>
-    <li>Contacts or other personal device data</li>
-    <li>Advertising identifiers</li>
-  </ul>
-
-  <h2>5. Security</h2>
-  <p>All financial data is stored locally on your device. The App supports PIN code and biometric authentication. We recommend enabling these features for additional protection.</p>
-
-  <h2>6. Children</h2>
-  <p>The App is not directed to children under 13 and does not knowingly collect data from children.</p>
-
-  <h2>7. Changes to This Policy</h2>
-  <p>If changes are made, the "Last updated" date at the top of this document will be revised. Continued use of the App constitutes acceptance of the updated Policy.</p>
-
-  <h2>8. Contact</h2>
-  <p>For privacy-related questions, please contact the developer: <a href="mailto:today1nomad@gmail.com">today1nomad@gmail.com</a></p>
-</div>
-
-<script>
-  function show(lang) {
-    document.getElementById('ru').style.display = lang === 'ru' ? 'block' : 'none';
-    document.getElementById('en').style.display = lang === 'en' ? 'block' : 'none';
-    document.querySelectorAll('.lang').forEach(function(el) {
-      el.classList.toggle('active', el.getAttribute('onclick').includes("'" + lang + "'"));
-    });
-    return false;
-  }
-</script>
 </body>
 </html>
